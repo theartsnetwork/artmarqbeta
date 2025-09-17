@@ -1,9 +1,9 @@
 (function($) {
 
-	/**
-	 * Generate an indented list of links from a nav. Meant for use with panel().
-	 * @return {jQuery} jQuery object.
-	 */
+        /**
+         * Generate an indented list of links from a nav. Meant for use with panel().
+         * @return {string} HTML markup for the navigation list.
+         */
 	$.fn.navList = function() {
 
 		var	$this = $(this);
