@@ -766,10 +766,13 @@ input.text:focus {
 
 .level-hero {
     background-position: 50% 50%;
-    background: linear-gradient(to right, #2e56ff, #8f37ff);
-    :#8F37FF;
+    background-color: #0e152b;
+    background-image:
+            linear-gradient(125deg, rgba(143, 55, 255, 0.18) 0%, rgba(143, 55, 255, 0) 52%),
+            linear-gradient(195deg, rgba(46, 86, 255, 0.24) 12%, rgba(46, 86, 255, 0) 60%),
+            linear-gradient(150deg, #0b1124 0%, #151d3b 32%, #203867 68%, #2e56ff 85%, #8f37ff 100%);
     background-repeat: no-repeat;
-    background-size: cover;
+    background-size: 155% 155%, 155% 155%, cover;
     color: #fff;
     height: 100%;
     padding: 0;
@@ -873,10 +876,14 @@ input.text:focus {
 /* home hero specific pages */
 
 .hero-home {
-    background: linear-gradient(217deg, rgba(255,0,0,.8), rgba(255,0,0,0) 70.71%),
-            linear-gradient(127deg, rgba(0,255,0,.8), rgba(0,255,0,0) 70.71%),
-            linear-gradient(336deg, rgba(0,0,255,.8), rgba(0,0,255,0) 70.71%);
-    : #8F37FF;
+    background-color: #0e152b;
+    background-image:
+            linear-gradient(125deg, rgba(143, 55, 255, 0.22) 0%, rgba(143, 55, 255, 0) 50%),
+            linear-gradient(200deg, rgba(46, 86, 255, 0.26) 10%, rgba(46, 86, 255, 0) 58%),
+            linear-gradient(150deg, #0b1124 0%, #161f3d 34%, #203b6e 68%, #2e56ff 85%, #8f37ff 100%);
+    background-repeat: no-repeat;
+    background-size: 165% 165%, 165% 165%, cover;
+    background-position: 40% 50%, 62% 65%, center;
     min-height: 400px;
 }
 
@@ -893,11 +900,9 @@ input.text:focus {
 
 @media (min-width: 600px) {
     .hero-home {
-        background: linear-gradient(217deg, rgba(255,0,0,.8), rgba(255,0,0,0) 70.71%),
-            linear-gradient(127deg, rgba(0,255,0,.8), rgba(0,255,0,0) 70.71%),
-            linear-gradient(336deg, rgba(0,0,255,.8), rgba(0,0,255,0) 70.71%);
-        : #8F37FF;
-        
+        background-size: 145% 145%, 150% 150%, cover;
+        background-position: 35% 50%, 60% 60%, center;
+
     }
 }
 
@@ -2853,9 +2858,21 @@ img {
     height: auto;
     border-bottom: 1px solid #fff;
     padding-top: 140px;
-    background: linear-gradient(217deg, rgba(255,0,0,.8), rgba(255,0,0,0) 70.71%),
-            linear-gradient(127deg, rgba(0,255,0,.8), rgba(0,255,0,0) 70.71%),
-            linear-gradient(336deg, rgba(0,0,255,.8), rgba(0,0,255,0) 70.71%);
+    background-color: #0e152b;
+    background-image:
+            linear-gradient(140deg, rgba(143, 55, 255, 0.2) 0%, rgba(143, 55, 255, 0) 48%),
+            linear-gradient(205deg, rgba(46, 86, 255, 0.28) 15%, rgba(46, 86, 255, 0) 62%),
+            linear-gradient(160deg, #0b1124 0%, #151f3d 38%, #1f396b 72%, #2e56ff 88%, #8f37ff 100%);
+    background-repeat: no-repeat;
+    background-size: 185% 185%, 170% 170%, cover;
+    background-position: 32% 45%, 70% 65%, center;
+}
+
+@media (min-width: 768px) {
+    .hero-careers {
+        background-size: 160% 160%, 150% 150%, cover;
+        background-position: 30% 40%, 68% 60%, center;
+    }
 }
 
 
